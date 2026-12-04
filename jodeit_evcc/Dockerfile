@@ -1,4 +1,4 @@
-FROM evcc/evcc:0.319.1
+FROM evcc/evcc:0.320.0
 
 ARG BUILD_VERSION
 ARG BUILD_ARCH
